@@ -121,9 +121,6 @@ with col2:
     st.pyplot(fig)
 
 st.markdown("---")
-st.markdown(
-    "📊 **Data Source:** Video Game Sales Dataset | "
-    "📁 **Created for:** Winter 2025/26 Final Project"
-)
+
 
 
